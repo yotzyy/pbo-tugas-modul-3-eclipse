@@ -1,0 +1,28 @@
+1.Array multidimensi pada dasarnya adalah sebuah array yang berisi array-array lain. Jika array biasa menyimpan elemen dalam satu urutan, array multidimensi dapat menyimpan data dalam format seperti tabel atau matriks yang memiliki baris dan kolom. Di Java, jenis yang paling umum adalah array dua dimensi, tetapi Anda juga bisa membuat array dengan tiga dimensi atau lebih.
+2.Berikut adalah 13 metode umum yang tersedia pada kelas 
+
+String di Java, yang bersifat immutable (tidak dapat diubah).
+length(): Mengembalikan jumlah total karakter dalam string.
+charAt(int index): Mengambil karakter pada indeks yang ditentukan.
+substring(int beginIndex): Membuat substring baru yang dimulai dari beginIndex hingga akhir string asli.
+substring(int beginIndex, int endIndex): Mengekstrak substring yang dimulai dari beginIndex hingga sebelum endIndex.
+equals(Object anotherObject): Membandingkan string dengan objek lain untuk kesetaraan. Metode ini bersifat case-sensitive (membedakan huruf besar dan kecil).
+equalsIgnoreCase(String anotherString): Membandingkan dua string untuk kesetaraan tanpa mempedulikan perbedaan huruf besar atau kecil.
+toUpperCase(): Mengubah semua karakter dalam string menjadi huruf besar.
+toLowerCase(): Mengubah semua karakter dalam string menjadi huruf kecil.
+concat(String str): Menggabungkan string yang ditentukan ke akhir string asli.
+replace(char oldChar, char newChar): Mengganti semua kemunculan karakter tertentu dengan karakter baru.
+trim(): Menghapus spasi di awal dan akhir string.
+split(String regex): Memecah string menjadi array substring berdasarkan sebuah pembatas (regex).
+contains(CharSequence s): Memeriksa apakah string mengandung urutan karakter tertentu dan mengembalikan nilai true atau false.
+
+3.
+Objek 
+
+immutable, yang keadaannya tidak dapat diubah setelah dibuat, menawarkan manfaat signifikan dalam pemrograman. Dua keuntungan utamanya adalah:
+
+
+Aman untuk Thread (Thread Safety): Objek immutable secara inheren aman untuk digunakan dalam lingkungan multithreading karena keadaannya tidak bisa diubah. Ini berarti objek tersebut dapat dibagikan dengan bebas di antara banyak thread tanpa risiko kerusakan atau inkonsistensi data, sehingga menghilangkan kebutuhan akan mekanisme sinkronisasi yang rumit.
+
+
+Kode Lebih Sederhana dan Andal: Penggunaan objek immutable menghasilkan kode yang lebih sederhana dan andal. Karena keadaannya tetap, Anda dapat memprediksi perilakunya dengan lebih pasti. Hal ini mengurangi bug dan membuat kode lebih mudah dipelihara serta di-debug, karena Anda tidak perlu melacak perubahan keadaan di berbagai bagian aplikasi Anda.
